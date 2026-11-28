@@ -1,5 +1,6 @@
 import argparse
 import sys
+from pathlib import Path
 
 from tools.apply import apply_file, pending
 from tools.common import FileStore, resolve, shard_arg
@@ -16,7 +17,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("file")
 
     p = sub.add_parser("query", help="run a read-only query on all 16 databases")
-    p.add_argument("sql")
+    p.add_argument("sql", help="SQL text or path to a .sql file")
 
     sub.add_parser("status", help="show the mapping and row counts of every shard")
 
@@ -56,7 +57,8 @@ def main(argv=None) -> int:
     if args.command == "apply":
         return apply_file(args.file, mapping)
     if args.command == "query":
-        return query_all(args.sql, mapping)
+        text = Path(args.sql).read_text(encoding="utf-8") if args.sql.endswith(".sql") else args.sql
+        return query_all(text, mapping)
     if args.command == "status":
         return status(mapping, doc.get("version"), store.name)
     if args.command == "pending":

@@ -20,24 +20,39 @@ def query_all(text: str, mapping: dict) -> int:
     return 0
 
 
+LEGACY_COUNTS = (
+    "SELECT (SELECT count(*) FROM travel_plans) AS plans, "
+    "(SELECT count(*) FROM locations) AS locations"
+)
+JSONB_COUNTS = (
+    "SELECT count(*) AS plans, coalesce(sum(location_count), 0) AS locations FROM travel_plans"
+)
+
+
+def _counts(conn) -> tuple[dict, str]:
+    legacy = conn.execute(
+        "SELECT to_regclass('public.locations') IS NOT NULL AS legacy"
+    ).fetchone()["legacy"]
+    counts = conn.execute(LEGACY_COUNTS if legacy else JSONB_COUNTS).fetchone()
+    return counts, "tables" if legacy else "jsonb"
+
+
 def status(mapping: dict, version, source: str) -> int:
     rows, total_plans, total_locations = [], 0, 0
     for key in SHARD_KEYS:
         target = mapping[key]
+        address = f"{target['host']}:{target['port']}"
         try:
             with connect(target) as conn:
-                counts = conn.execute(
-                    "SELECT (SELECT count(*) FROM travel_plans) AS plans, "
-                    "(SELECT count(*) FROM locations) AS locations"
-                ).fetchone()
+                counts, storage = _counts(conn)
             total_plans += counts["plans"]
             total_locations += counts["locations"]
-            rows.append([key, target["node"], target["dbname"], f"{target['host']}:{target['port']}",
-                         counts["plans"], counts["locations"], "ok"])
+            rows.append([key, target["node"], target["dbname"], address,
+                         counts["plans"], counts["locations"], storage, "ok"])
         except Exception as exc:
-            rows.append([key, target["node"], target["dbname"], f"{target['host']}:{target['port']}",
-                         "-", "-", "ERROR: " + str(exc).strip().splitlines()[0]])
+            rows.append([key, target["node"], target["dbname"], address,
+                         "-", "-", "-", "ERROR: " + str(exc).strip().splitlines()[0]])
     print(f"Mapping: {source}, version {version}")
-    print_table(["shard", "node", "database", "address", "plans", "locations", "state"], rows)
+    print_table(["shard", "node", "database", "address", "plans", "locations", "storage", "state"], rows)
     print(f"Total: {total_plans} plans, {total_locations} locations")
     return 0
