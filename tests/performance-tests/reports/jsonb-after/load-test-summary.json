@@ -1,0 +1,1315 @@
+{
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "groups": [],
+        "checks": [
+            {
+              "passes": 2,
+              "fails": 0,
+              "name": "status is one of [200]",
+              "path": "::setup::status is one of [200]",
+              "id": "84b02e47d7215ea2820ab6ef6dc429f3"
+            },
+            {
+              "name": "API is healthy",
+              "path": "::setup::API is healthy",
+              "id": "c5aa59fedd1a1826c01ac9514594957d",
+              "passes": 1,
+              "fails": 0
+            },
+            {
+              "name": "status is healthy",
+              "path": "::setup::status is healthy",
+              "id": "b202d5c1c558b315ad1b4f700da34155",
+              "passes": 1,
+              "fails": 0
+            },
+            {
+              "id": "5e844271b73e134c96f69cc7ea9c3bf1",
+              "passes": 1,
+              "fails": 0,
+              "name": "plans list retrieved",
+              "path": "::setup::plans list retrieved"
+            },
+            {
+              "passes": 1,
+              "fails": 0,
+              "name": "response is array",
+              "path": "::setup::response is array",
+              "id": "005055520f75ead0534c5347fab4c957"
+            },
+            {
+              "passes": 200,
+              "fails": 0,
+              "name": "status is one of [201]",
+              "path": "::setup::status is one of [201]",
+              "id": "7c278eec949bf686c4bf5c8acd4a777d"
+            },
+            {
+              "name": "plan created successfully",
+              "path": "::setup::plan created successfully",
+              "id": "503abbf1294e289c5b1a337decd83064",
+              "passes": 50,
+              "fails": 0
+            },
+            {
+              "id": "23a4d9b6fc9be3aac18e83b576700906",
+              "passes": 50,
+              "fails": 0,
+              "name": "plan has valid UUID",
+              "path": "::setup::plan has valid UUID"
+            },
+            {
+              "name": "plan has version 1",
+              "path": "::setup::plan has version 1",
+              "id": "2136f68b592864bdfbb3a3c1f37a66a2",
+              "passes": 50,
+              "fails": 0
+            },
+            {
+              "name": "location created successfully",
+              "path": "::setup::location created successfully",
+              "id": "1fc024f74a6790ebf831c42de85527a0",
+              "passes": 150,
+              "fails": 0
+            },
+            {
+              "name": "location has visit_order",
+              "path": "::setup::location has visit_order",
+              "id": "bf622d1bb02876d41b0e4e465775834e",
+              "passes": 150,
+              "fails": 0
+            },
+            {
+              "name": "location linked to plan",
+              "path": "::setup::location linked to plan",
+              "id": "082078976ad12d101071c56adb884786",
+              "passes": 150,
+              "fails": 0
+            }
+          ],
+        "name": "setup",
+        "path": "::setup",
+        "id": "5c0f8025f7e0b6654089e5b00e950f1a"
+      },
+      {
+        "name": "collaborator",
+        "path": "::collaborator",
+        "id": "ec4ed27c6ced19ca89757627493b447b",
+        "groups": [],
+        "checks": [
+            {
+              "name": "status is one of [200]",
+              "path": "::collaborator::status is one of [200]",
+              "id": "5dd69095d586af9c408d09fcc8fa39c2",
+              "passes": 19930,
+              "fails": 0
+            },
+            {
+              "name": "plan retrieved successfully",
+              "path": "::collaborator::plan retrieved successfully",
+              "id": "a6a8400a799ce1b2c3ea5296a0b9cddf",
+              "passes": 19930,
+              "fails": 0
+            },
+            {
+              "name": "plan has locations array",
+              "path": "::collaborator::plan has locations array",
+              "id": "ee0e2361099c0666fc3175cbcbf69f63",
+              "passes": 19930,
+              "fails": 0
+            },
+            {
+              "name": "status is one of [200,409]",
+              "path": "::collaborator::status is one of [200,409]",
+              "id": "e29c8389c4745f656541a8fe363cc6ad",
+              "passes": 9173,
+              "fails": 0
+            },
+            {
+              "passes": 5593,
+              "fails": 0,
+              "name": "location updated successfully",
+              "path": "::collaborator::location updated successfully",
+              "id": "bf98760c69b3195ff87ab51de326dca6"
+            },
+            {
+              "name": "location version incremented",
+              "path": "::collaborator::location version incremented",
+              "id": "a0673ba859cb14e101696b1696bbd790",
+              "passes": 5593,
+              "fails": 0
+            },
+            {
+              "passes": 4716,
+              "fails": 0,
+              "name": "status is one of [201]",
+              "path": "::collaborator::status is one of [201]",
+              "id": "7be38c1f8989ec638c876d1115e768fa"
+            },
+            {
+              "name": "location created successfully",
+              "path": "::collaborator::location created successfully",
+              "id": "2e1c5c757d1516f0598f858e37a07727",
+              "passes": 4716,
+              "fails": 0
+            },
+            {
+              "name": "location has visit_order",
+              "path": "::collaborator::location has visit_order",
+              "id": "122f4a68c1a115b7e8300b3dc6595699",
+              "passes": 4716,
+              "fails": 0
+            },
+            {
+              "name": "location linked to plan",
+              "path": "::collaborator::location linked to plan",
+              "id": "03b4772bf646558e8fac68455eb59e04",
+              "passes": 4716,
+              "fails": 0
+            },
+            {
+              "id": "56660f743ffbb4aa64bc78605dcd89e9",
+              "passes": 4716,
+              "fails": 0,
+              "name": "status is one of [204]",
+              "path": "::collaborator::status is one of [204]"
+            },
+            {
+              "fails": 0,
+              "name": "location deleted successfully",
+              "path": "::collaborator::location deleted successfully",
+              "id": "04d7435387528e493df8c0c6b8047a6a",
+              "passes": 4716
+            },
+            {
+              "name": "plan updated successfully",
+              "path": "::collaborator::plan updated successfully",
+              "id": "1bb275feed173ff209d2ac9772291f5c",
+              "passes": 2310,
+              "fails": 0
+            },
+            {
+              "name": "version incremented",
+              "path": "::collaborator::version incremented",
+              "id": "4307cba4509186069034ee13c7c88cc1",
+              "passes": 2310,
+              "fails": 0
+            },
+            {
+              "name": "location conflict returns current_version",
+              "path": "::collaborator::location conflict returns current_version",
+              "id": "cbee9084c54e82c774b81884cc581070",
+              "passes": 774,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "plan conflict returns current_version",
+              "path": "::collaborator::plan conflict returns current_version",
+              "id": "14f1e0fa35d7d15cd1a3a74430cadb15",
+              "passes": 496
+            }
+          ]
+      },
+      {
+        "groups": [],
+        "checks": [
+            {
+              "name": "status is one of [201]",
+              "path": "::planner::status is one of [201]",
+              "id": "5b186553812fa4026b975bc73d4ee7d7",
+              "passes": 17620,
+              "fails": 0
+            },
+            {
+              "name": "plan created successfully",
+              "path": "::planner::plan created successfully",
+              "id": "42a9e324821fafad207bea7866b6abb9",
+              "passes": 5067,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "plan has valid UUID",
+              "path": "::planner::plan has valid UUID",
+              "id": "829add3f4978204887acd5d00226bf20",
+              "passes": 5067
+            },
+            {
+              "name": "plan has version 1",
+              "path": "::planner::plan has version 1",
+              "id": "14d515a7cc2cbf4acb37edf3dd977a6e",
+              "passes": 5067,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "location created successfully",
+              "path": "::planner::location created successfully",
+              "id": "ad1ab5251ad118ea40e8bde9e6bbf3a2",
+              "passes": 12553
+            },
+            {
+              "fails": 0,
+              "name": "location has visit_order",
+              "path": "::planner::location has visit_order",
+              "id": "a87e8960e311a09281957c929de78d23",
+              "passes": 12553
+            },
+            {
+              "id": "be93d3a5b1162d22a7202e6acc037e61",
+              "passes": 12553,
+              "fails": 0,
+              "name": "location linked to plan",
+              "path": "::planner::location linked to plan"
+            },
+            {
+              "name": "status is one of [200]",
+              "path": "::planner::status is one of [200]",
+              "id": "1da26336f840c24d3f3700ee935c2e06",
+              "passes": 10134,
+              "fails": 0
+            },
+            {
+              "name": "plan retrieved successfully",
+              "path": "::planner::plan retrieved successfully",
+              "id": "34710d3a56d87f5c816ab466e0804acf",
+              "passes": 10134,
+              "fails": 0
+            },
+            {
+              "id": "fa6d918152dd96b3b8cf6a4f3da03541",
+              "passes": 10134,
+              "fails": 0,
+              "name": "plan has locations array",
+              "path": "::planner::plan has locations array"
+            },
+            {
+              "id": "6a538a8cfa3673db78d321749e348c51",
+              "passes": 10134,
+              "fails": 0,
+              "name": "status is one of [200,409]",
+              "path": "::planner::status is one of [200,409]"
+            },
+            {
+              "passes": 5067,
+              "fails": 0,
+              "name": "location updated successfully",
+              "path": "::planner::location updated successfully",
+              "id": "eba2fdd488e39c3b7490d15d8bbf3ec0"
+            },
+            {
+              "name": "location version incremented",
+              "path": "::planner::location version incremented",
+              "id": "4c66ac929d568d304f9c5e0d0257fbbd",
+              "passes": 5067,
+              "fails": 0
+            },
+            {
+              "name": "plan updated successfully",
+              "path": "::planner::plan updated successfully",
+              "id": "56dbde1d72a03f4b6e854eb8cb3dc7ce",
+              "passes": 5067,
+              "fails": 0
+            },
+            {
+              "name": "version incremented",
+              "path": "::planner::version incremented",
+              "id": "7be0629d8b84f91d0e42a1a2349e5b92",
+              "passes": 5067,
+              "fails": 0
+            },
+            {
+              "path": "::planner::status is one of [204]",
+              "id": "e18cac73841953da447252cbbbb1ff49",
+              "passes": 5067,
+              "fails": 0,
+              "name": "status is one of [204]"
+            },
+            {
+              "name": "plan deleted successfully",
+              "path": "::planner::plan deleted successfully",
+              "id": "ace0f74fa611572cc3e4038d8a5467bc",
+              "passes": 5067,
+              "fails": 0
+            }
+          ],
+        "name": "planner",
+        "path": "::planner",
+        "id": "e442fcfe9b44fda3c31f59ad431c1e10"
+      },
+      {
+        "name": "viewer",
+        "path": "::viewer",
+        "id": "9a73be01953800e84276172524c64e72",
+        "groups": [],
+        "checks": [
+            {
+              "id": "967caf569f40b97ab0cc028b267a6929",
+              "passes": 9223,
+              "fails": 0,
+              "name": "status is one of [200]",
+              "path": "::viewer::status is one of [200]"
+            },
+            {
+              "name": "plan retrieved successfully",
+              "path": "::viewer::plan retrieved successfully",
+              "id": "5735dc034ad5dd8d0457b3af864bc6bb",
+              "passes": 7852,
+              "fails": 0
+            },
+            {
+              "name": "plan has locations array",
+              "path": "::viewer::plan has locations array",
+              "id": "7b5358b15a2c405ff0f4d6a025be7dc6",
+              "passes": 7852,
+              "fails": 0
+            },
+            {
+              "name": "plans list retrieved",
+              "path": "::viewer::plans list retrieved",
+              "id": "91873f35a118d67fb48357904ab3fcd0",
+              "passes": 1371,
+              "fails": 0
+            },
+            {
+              "fails": 0,
+              "name": "response is array",
+              "path": "::viewer::response is array",
+              "id": "6ee67b71761fc7ac3dcda428f8997e6b",
+              "passes": 1371
+            }
+          ]
+      },
+      {
+        "name": "teardown",
+        "path": "::teardown",
+        "id": "a8a9942382e8ffe2e56ef29e664b8229",
+        "groups": [],
+        "checks": [
+            {
+              "path": "::teardown::status is one of [200]",
+              "id": "a8bbc7cc8e3a69a1dfa1cb99f3be32f1",
+              "passes": 1,
+              "fails": 0,
+              "name": "status is one of [200]"
+            },
+            {
+              "name": "plans list retrieved",
+              "path": "::teardown::plans list retrieved",
+              "id": "53d9159db0aa76427cc33d287de8edc6",
+              "passes": 1,
+              "fails": 0
+            },
+            {
+              "name": "response is array",
+              "path": "::teardown::response is array",
+              "id": "722230c158ed0582b007d691a1616de0",
+              "passes": 1,
+              "fails": 0
+            },
+            {
+              "path": "::teardown::status is one of [204]",
+              "id": "6a04f7e050b48d5e61b0fdb33cba5723",
+              "passes": 50,
+              "fails": 0,
+              "name": "status is one of [204]"
+            },
+            {
+              "name": "plan deleted successfully",
+              "path": "::teardown::plan deleted successfully",
+              "id": "26ca0951a4defad59646ac6dba1ef316",
+              "passes": 50,
+              "fails": 0
+            }
+          ]
+      }
+    ],
+    "checks": []
+  },
+  "options": {
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": "",
+    "noColor": false
+  },
+  "state": {
+    "isStdOutTTY": true,
+    "isStdErrTTY": true,
+    "testRunDurationMs": 1034045.0113
+  },
+  "metrics": {
+    "vus": {
+      "values": {
+        "min": 0,
+        "max": 300,
+        "value": 0
+      },
+      "type": "gauge",
+      "contains": "default"
+    },
+    "optimistic_lock_conflicts{phase:s05_ramp_200}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 65,
+        "fails": 1026,
+        "rate": 0.05957836846929423
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s01_ramp_50}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 6.671519999999999,
+        "p(99)": 24.814339999999987,
+        "avg": 4.311713808975839,
+        "min": 1.5271,
+        "med": 3.8216,
+        "max": 37.2652,
+        "p(90)": 5.435180000000003
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s04_hold_100}": {
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 27.970570000000016,
+        "avg": 4.404660033119047,
+        "min": 1.2501,
+        "med": 3.7467,
+        "max": 48.2858,
+        "p(90)": 5.4578500000000005,
+        "p(95)": 7.1121
+      }
+    },
+    "http_reqs{phase:s06_hold_200}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 20702,
+        "rate": 20.02040508272795
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "group_duration": {
+      "values": {
+        "max": 20867.031,
+        "p(90)": 15836.595760000002,
+        "p(95)": 16865.982079999998,
+        "p(99)": 18464.09168,
+        "avg": 9265.62759658498,
+        "min": 2048.9425,
+        "med": 7942.1702
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 7942.1702,
+        "max": 20867.031,
+        "p(90)": 15836.595760000002,
+        "p(95)": 16865.982079999998,
+        "p(99)": 18464.09168,
+        "avg": 9265.635412508112,
+        "min": 2048.9425
+      }
+    },
+    "http_reqs{phase:s02_hold_50}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 5049,
+        "rate": 4.882766170548422
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s09_down_0}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 4.2194,
+        "max": 215.7828,
+        "p(90)": 14.7958,
+        "p(95)": 27.4568,
+        "p(99)": 50.15071000000014,
+        "avg": 7.426504216768235,
+        "min": 1.0475
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "optimistic_lock_conflicts{phase:s01_ramp_50}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 164
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "optimistic_lock_conflicts{phase:s02_hold_50}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.016175071360608945,
+        "passes": 17,
+        "fails": 1034
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_failed{phase:s09_down_0}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 6071
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s03_ramp_100}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 5.257560000000001,
+        "p(95)": 6.015080000000003,
+        "p(99)": 25.186252000000003,
+        "avg": 4.209966836734692,
+        "min": 1.5083,
+        "med": 3.7263,
+        "max": 44.5149
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs{phase:s01_ramp_50}": {
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      },
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 869,
+        "rate": 0.8403889487436281
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.001733330035397841,
+        "min": 0,
+        "med": 0,
+        "max": 1.5067,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      }
+    },
+    "http_reqs{phase:s03_ramp_100}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 2548,
+        "rate": 2.464109368698233
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs{phase:s05_ramp_200}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 5133,
+        "rate": 4.964000545340671
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s02_hold_50}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 5.779219999999999,
+        "p(99)": 24.956927999999973,
+        "avg": 4.141190612002358,
+        "min": 1.2212,
+        "med": 3.7264,
+        "max": 45.5354,
+        "p(90)": 5.0293399999999995
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 21400167,
+        "rate": 20695.585555889622
+      }
+    },
+    "http_reqs{phase:s08_hold_300}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 31443,
+        "rate": 30.407767221341654
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "api_errors": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 90966
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 1.0432,
+        "med": 4.21095,
+        "max": 674.0051,
+        "p(90)": 15.24715,
+        "p(95)": 29.668725000000002,
+        "p(99)": 53.700040000000286,
+        "avg": 7.553435195567496
+      },
+      "thresholds": {
+        "p(99)<2000": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs{phase:s09_down_0}": {
+      "contains": "default",
+      "values": {
+        "count": 6071,
+        "rate": 5.87111773052079
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      },
+      "type": "counter"
+    },
+    "optimistic_lock_conflicts{phase:s07_ramp_300}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.07419530823786143,
+        "passes": 136,
+        "fails": 1697
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_failed{phase:s02_hold_50}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 5049
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 300,
+        "min": 300,
+        "max": 300
+      }
+    },
+    "http_req_failed{phase:s06_hold_200}": {
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 20702
+      }
+    },
+    "optimistic_lock_conflicts{phase:s09_down_0}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.062406015037593986,
+        "passes": 83,
+        "fails": 1247
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_failed{phase:s04_hold_100}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 0,
+        "fails": 10266,
+        "rate": 0
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "rate": 183198.8810253448,
+        "count": 189435889
+      }
+    },
+    "optimistic_lock_conflicts": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 1270,
+        "fails": 18037,
+        "rate": 0.06577925104884239
+      }
+    },
+    "http_req_failed{phase:s01_ramp_50}": {
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 869
+      }
+    },
+    "http_req_duration{phase:s07_ramp_300}": {
+      "values": {
+        "avg": 8.350962843125778,
+        "min": 1.0512,
+        "med": 4.2485,
+        "max": 226.1932,
+        "p(90)": 19.7324,
+        "p(95)": 32.9008,
+        "p(99)": 55.89913999999997
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_failed{phase:s07_ramp_300}": {
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 8561
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(99)": 0,
+        "avg": 0.0018232691335224138,
+        "min": 0,
+        "med": 0,
+        "max": 1.0137,
+        "p(90)": 0,
+        "p(95)": 0
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 14.7242,
+        "p(95)": 28.609724999999997,
+        "p(99)": 51.263845,
+        "avg": 7.284355316271937,
+        "min": 1.0227,
+        "med": 4.1542,
+        "max": 670.2588
+      }
+    },
+    "http_req_failed": {
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 0,
+        "fails": 90966,
+        "rate": 0
+      }
+    },
+    "http_req_duration{phase:s05_ramp_200}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 5.011914825638035,
+        "min": 1.0473,
+        "med": 3.9847,
+        "max": 55.6711,
+        "p(90)": 6.883700000000001,
+        "p(95)": 12.122039999999991,
+        "p(99)": 31.068908000000004
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{phase:s08_hold_300}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 9.629866071939713,
+        "min": 1.0476,
+        "med": 4.7501,
+        "max": 134.5286,
+        "p(90)": 26.572480000000002,
+        "p(95)": 38.34695,
+        "p(99)": 59.93511799999998
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_failed{phase:s03_ramp_100}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 2548
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{type:write}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 8.33611393683729,
+        "min": 1.5389,
+        "med": 4.7129,
+        "max": 674.0051,
+        "p(90)": 14.838799999999999,
+        "p(95)": 28.25295,
+        "p(99)": 57.2101
+      },
+      "thresholds": {
+        "p(95)<1000": {
+          "ok": true
+        }
+      }
+    },
+    "optimistic_lock_conflicts{phase:s06_hold_200}": {
+      "contains": "default",
+      "values": {
+        "rate": 0.06254311335939296,
+        "passes": 272,
+        "fails": 4077
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate"
+    },
+    "http_req_failed{phase:s05_ramp_200}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 5133
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 90966,
+        "rate": 87.97102544466384
+      }
+    },
+    "http_req_failed{phase:s08_hold_300}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 31443
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{type:read}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 30.753189999999964,
+        "p(99)": 50.07340200000002,
+        "avg": 6.524020417408994,
+        "min": 1.0432,
+        "med": 2.73745,
+        "max": 134.5286,
+        "p(90)": 16.185589999999976
+      },
+      "thresholds": {
+        "p(95)<500": {
+          "ok": true
+        }
+      }
+    },
+    "optimistic_lock_conflicts{phase:s08_hold_300}": {
+      "values": {
+        "rate": 0.08837415166715845,
+        "passes": 599,
+        "fails": 6179
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 7.553435195567496,
+        "min": 1.0432,
+        "med": 4.21095,
+        "max": 674.0051,
+        "p(90)": 15.24715,
+        "p(95)": 29.668725000000002,
+        "p(99)": 53.700040000000286
+      }
+    },
+    "optimistic_lock_conflicts{phase:s03_ramp_100}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0.015717092337917484,
+        "passes": 8,
+        "fails": 501
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      }
+    },
+    "http_reqs{phase:s04_hold_100}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 10266,
+        "rate": 9.928001090681342
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      }
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 17013,
+        "rate": 16.452862123101664
+      }
+    },
+    "http_req_tls_handshaking": {
+      "contains": "time",
+      "values": {
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0
+      },
+      "type": "trend"
+    },
+    "optimistic_lock_retries": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 1270,
+        "rate": 1.2281863807875808
+      }
+    },
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 0.538,
+        "p(95)": 1.0592,
+        "p(99)": 2.709990000000008,
+        "avg": 0.26725661016203733,
+        "min": 0,
+        "med": 0,
+        "max": 20.4277
+      }
+    },
+    "checks": {
+      "contains": "default",
+      "values": {
+        "rate": 1,
+        "passes": 284331,
+        "fails": 0
+      },
+      "thresholds": {
+        "rate>0.95": {
+          "ok": true
+        }
+      },
+      "type": "rate"
+    },
+    "http_reqs{phase:s07_ramp_300}": {
+      "contains": "default",
+      "values": {
+        "count": 8561,
+        "rate": 8.279136697576755
+      },
+      "thresholds": {
+        "count>=0": {
+          "ok": true
+        }
+      },
+      "type": "counter"
+    },
+    "http_req_connecting": {
+      "values": {
+        "p(95)": 0,
+        "p(99)": 0,
+        "avg": 0.0014402974737814135,
+        "min": 0,
+        "med": 0,
+        "max": 1.383,
+        "p(90)": 0
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "optimistic_lock_conflicts{phase:s04_hold_100}": {
+      "values": {
+        "fails": 2093,
+        "rate": 0.04122766834631241,
+        "passes": 90
+      },
+      "thresholds": {
+        "rate>=0": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    },
+    "http_req_duration{phase:s06_hold_200}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 7.727576427398323,
+        "min": 1.0432,
+        "med": 4.18715,
+        "max": 674.0051,
+        "p(90)": 12.315180000000003,
+        "p(95)": 27.367310000000003,
+        "p(99)": 58.646900000001104
+      },
+      "thresholds": {
+        "max>=0": {
+          "ok": true
+        }
+      }
+    }
+  },
+  "setup_data": {
+    "sharedPlanIds": [
+      "f9ce286c-8ccd-4950-920f-3e8902462e16",
+      "ec7187cd-f6e2-4b0c-8dc6-dca20c46782e",
+      "bc424ee7-dbd4-41f7-aacc-9016c7d59f90",
+      "949bbc3b-861f-4d28-91e5-b3bc96cc6a57",
+      "d8d6eabf-f671-46fb-b381-d21539318103",
+      "1250e1d0-e835-4727-968b-d3eddcea399b",
+      "4cf4413b-cf14-4aeb-9b69-9de9b90ac3f4",
+      "17bc4dfa-cbe1-48e8-8ef7-9b9a94c3c238",
+      "3d9c6333-1d7d-4700-a1c0-51e1fbd9d66a",
+      "90da58b1-e109-4c56-b402-ec3d48ff7666",
+      "90a45778-84ed-4758-9457-ab3239ab8aa2",
+      "f5db98a1-1dcb-458d-8476-98a555a90c2b",
+      "fd967752-692f-4893-8d71-d67ecfdea7f6",
+      "d40eff6f-bf15-4b7c-8a36-fe0f4c8d6933",
+      "1fd2ca65-39c7-43e2-a2d6-d2f12cee8df2",
+      "a7532113-8c12-447c-b9cf-ee5b8717401a",
+      "357cdcf3-d8fb-4a4c-b69b-8dfa72445dc9",
+      "cdc423bf-889a-4179-a3c2-96f801860367",
+      "ecfa9c4b-dc6a-4d40-b37b-6eacbef86734",
+      "a2c9f477-7b03-40b0-8164-0a7b15d7bff9",
+      "8d61e152-2417-478a-b9eb-372260d47155",
+      "df6a5c03-11fd-46c0-b04b-b9f20e1cabbc",
+      "a024c0f5-96dd-404d-8124-7cd41f3ca256",
+      "e8d52153-2178-4bb0-aba1-211587f82e91",
+      "420c2847-592a-48f9-9773-c96e41115d70",
+      "111120eb-6f76-4a2a-8859-5d7cfaa6c5a2",
+      "5f5d86a0-a712-471d-baea-7cc6ad5d2b33",
+      "32cc4718-95d2-4468-996a-ebd50185cc54",
+      "cce902c5-4917-40b5-9f23-88318fe632c0",
+      "ad483f79-8ddf-4be7-a2cf-8218544e167c",
+      "c859ad6f-d4cb-4cce-b2ac-aa31a8bc2dc4",
+      "dd6ad147-caf6-4ce5-95f3-cca3ec52ba17",
+      "087837d3-ecde-4897-945a-426b3b29367e",
+      "44d60378-f772-40a5-9ed0-f82432b36a7d",
+      "15f34ed8-f747-497b-83bd-83f94d9b73a5",
+      "315f1388-041b-4ae4-8250-ed711a4edc18",
+      "f584be1e-2cf1-47ac-a4dc-27896b271354",
+      "3f58df81-211c-4dae-8412-907e5e184291",
+      "40dd14b2-0b28-4cf6-83d9-113498e70d2a",
+      "e1f4b413-4e71-4c1f-afae-8d6e57614303",
+      "49c6708c-1301-4f34-9a1d-e753462fbfd9",
+      "1d9a3fb6-3247-4505-afcd-53f05a2796c4",
+      "29cdfa79-5af7-4c31-8ca8-01d18da49f5a",
+      "ecf17269-bbd3-4ec0-870e-3e25bfd16d7a",
+      "d0ce2704-f949-4e49-bec2-80afd0633ebc",
+      "3260ddef-8c86-4b97-bfe2-129987ce6681",
+      "f80bffd8-305b-420e-87d5-b52c0b5d9445",
+      "e7d1de4a-a26d-4acc-8f6a-d2f0fffa9a2b",
+      "3d710056-733b-4aa9-a636-df26ffaad1b1",
+      "dc6d90b8-6838-472e-80ac-94f31add8343"
+    ]
+  }
+}

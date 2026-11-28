@@ -1,0 +1,19 @@
+﻿============================================================================================================
+DOCKER STATS — load-test   (2026-11-28 16:32:26 – 16:50:24, k6 exit code 0)
+============================================================================================================
+Середовище: Docker 29.9.1, Docker Desktop, доступно Docker: 16 CPU, 7.7 GB RAM
+Заміри: кожні 5 с, файл reports\jsonb-before\load-test-docker-stats.csv
+CPU % — як у docker stats: 100% = одне повне ядро.
+
+Контейнер               Замірів    CPU avg    CPU max    RAM старт   RAM кінець      RAM max    Ліміт RAM PIDs max
+------------------------------------------------------------------------------------------------------------
+traveler_grafana            215       0.6%       3.4%     111.4 MB      94.5 MB     113.7 MB       512 MB       15
+traveler_postgres_00        215       1.7%         7%      46.9 MB      90.8 MB      91.3 MB      1024 MB       27
+traveler_postgres_01        215       1.9%       6.6%      46.5 MB      92.7 MB      95.5 MB      1024 MB       29
+traveler_postgres_02        215       1.5%       6.3%      49.1 MB        84 MB      89.1 MB      1024 MB       30
+traveler_postgres_03        215       1.4%       5.7%      45.7 MB      89.7 MB      90.9 MB      1024 MB       27
+traveler_prometheus         215       0.4%       3.2%      30.7 MB      40.2 MB      40.8 MB       512 MB        6
+traveler_web                215      26.9%      74.1%      66.1 MB      81.4 MB      89.3 MB       512 MB      122
+
+Підсумок k6: reports\jsonb-before\load-test-summary.txt, графіки: reports\jsonb-before\load-test-dashboard.html
+============================================================================================================
