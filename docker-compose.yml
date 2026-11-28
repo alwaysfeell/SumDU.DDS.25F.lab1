@@ -104,7 +104,7 @@ services:
       target: runtime
       args:
         PYTHON_VERSION: ${PYTHON_VERSION:-3.15}
-    image: traveler-api:lab7
+    image: traveler-api:lab8
     container_name: traveler_web
     restart: unless-stopped
     environment:

@@ -4,7 +4,7 @@ from fastapi import APIRouter, Response
 from psycopg import sql
 
 from app.errors import not_found, version_conflict
-from app.routers.locations import LOCATION_COLUMNS
+from app.routers.locations import location_view
 from app.schemas import TravelPlanCreate, TravelPlanUpdate
 from app.shards import new_plan_id, shard_key, shards
 from app.utils import set_clause, to_json
@@ -21,11 +21,7 @@ PLAN_COLUMNS = (
 def list_travel_plans():
     def work(conn):
         return conn.execute(
-            f"""
-            SELECT {PLAN_COLUMNS},
-                   (SELECT COUNT(*) FROM locations l WHERE l.travel_plan_id = p.id) AS location_count
-            FROM travel_plans p
-            """
+            f"SELECT {PLAN_COLUMNS}, location_count FROM travel_plans"
         ).fetchall()
 
     rows = [row for part in shards.run_all(work).values() for row in part]
@@ -54,21 +50,17 @@ def create_travel_plan(body: TravelPlanCreate):
 @router.get("/{plan_id}")
 def get_travel_plan(plan_id: UUID):
     def work(conn):
-        conn.execute("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY")
         plan = conn.execute(
-            f"SELECT {PLAN_COLUMNS} FROM travel_plans WHERE id = %s", (plan_id,)
+            f"SELECT {PLAN_COLUMNS}, locations FROM travel_plans WHERE id = %s", (plan_id,)
         ).fetchone()
         if plan is None:
             raise not_found("Travel plan")
-        locations = conn.execute(
-            f"SELECT {LOCATION_COLUMNS} FROM locations WHERE travel_plan_id = %s ORDER BY visit_order",
-            (plan_id,),
-        ).fetchall()
-        return plan, locations
+        return plan
 
-    plan, locations = shards.run(shard_key(plan_id), work)
+    plan = shards.run(shard_key(plan_id), work)
+    locations = plan.pop("locations")
     result = to_json(plan)
-    result["locations"] = [to_json(loc) for loc in locations]
+    result["locations"] = [location_view(plan_id, loc) for loc in locations]
     return result
 
 
